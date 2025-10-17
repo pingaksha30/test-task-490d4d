@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+  <head><meta charset="utf-8"><title>test-task</title></head>
+  <body>
+    <h1>test-task</h1>
+    <p id="brief">Create a simple demo app that shows a URL parameter.</p>
+    <div id="content">Loading...</div>
+    <script>
+      const params = new URLSearchParams(location.search);
+      const url = params.get("url");
+      if (url) {
+        document.getElementById("content").textContent = 'URL: ' + url;
+      } else {
+        document.getElementById("content").textContent = 'No ?url provided — using default attachment.';
+      }
+    </script>
+  </body>
+</html>
